@@ -1,0 +1,77 @@
+TRUMP, MUSK AND THE ALIEN TECHNOLOGY MYSTERY - 50 IMAGE PROMPTS
+Format: 16:9 (1920x1080). Paste STYLE SUFFIX at the end of every prompt.
+
+STYLE SUFFIX (add to each prompt):
+cinematic, dark moody lighting, teal and orange color grade, ultra detailed, film grain, dramatic shadows, 16:9, no text, no watermark
+
+NEGATIVE PROMPT (use for all):
+text, letters, logos, watermark, real person face, celebrity, deformed, blurry, low quality, extra limbs
+
+=== SECTION 1: HOOK (images 1-5) ===
+1. A glowing orb of light hovering over a dark desert at night, stars above
+2. Silhouette of a lone man on a hilltop looking up at strange lights in the sky, seen from behind
+3. Extreme close-up of a human eye reflecting a glowing light in the sky
+4. Two silhouetted figures facing each other in a dark room, split beams of light between them
+5. A dark desk with a classified folder marked with a red stamp, bright light spilling from inside it
+
+=== SECTION 2: WHERE IT STARTED (images 6-13) ===
+6. The US Capitol building at dusk under dramatic stormy clouds
+7. An empty congressional hearing room, a single witness table, dim lights, no people
+8. Silhouette of a witness speaking at a microphone, seen from behind, dark hearing room
+9. A stack of documents covered with thick black redaction bars on a wooden table
+10. A glowing blue unidentified object hovering above a military base fence at night
+11. Silhouette of a whistleblower in shadow, backlit by a bright window, face hidden
+12. A vintage film projector beaming grainy footage of a strange object in the sky
+13. A secret underground hangar with a large object covered by a tarp, cold blue light
+
+=== SECTION 3: WHERE MUSK COMES IN (images 14-21) ===
+14. A rocket launching at night with huge flames and smoke, wide cinematic shot
+15. A constellation of satellites orbiting Earth, glowing lines connecting them
+16. Silhouette of a businessman in a suit standing before a rocket launch pad, seen from behind
+17. A long government office corridor with glowing data screens on the walls, empty
+18. A conspiracy board with red strings connecting UFO photos, maps and notes, dark room
+19. A giant glowing question mark made of light floating over a dark desk
+20. Two empty chairs turned away from each other in a spotlighted dark room
+21. A broken glowing chain link on a dark surface, sparks flying
+
+=== SECTION 4: THE FILES DROP (images 22-31) ===
+22. A desk calendar with one date glowing, surrounded by scattered documents
+23. A hand opening a manila envelope with bright light spilling out
+24. A grainy black-and-white photo of a triangular object in the sky, vintage style
+25. View from a fighter jet cockpit with a blurry glowing object on the targeting display
+26. A stack of memos stamped with a red DECLASSIFIED mark, dramatic top light
+27. Infrared night-vision style footage of a glowing dot above the ocean
+28. A wall of monitors in a dark newsroom showing abstract night sky images
+29. A magnifying glass held over a photograph of a mysterious object in the sky
+30. A completely empty hangar with a single beam of light on bare concrete
+31. A shadowy unclear shape inside thick fog, mysterious and uncertain
+
+=== SECTION 5: THE RACE FOR THE TECHNOLOGY (images 32-37) ===
+32. A glowing world map with three regions connected by bright competing lines
+33. A futuristic glowing energy core in a secret laboratory, scientists as silhouettes
+34. Earth at night seen from space, city lights glowing, a mysterious light trail above
+35. A chess board with glowing pieces over a world map background
+36. Scientist silhouettes studying a floating metallic fragment in a sealed lab
+37. A futuristic spacecraft blueprint glowing on a dark table
+
+=== SECTION 6: PUBLIC PRESSURE, THEN SILENCE (images 38-44) ===
+38. A large crowd of people at night all looking up at the sky, seen from behind
+39. Two glowing bar graphs side by side, almost equal height, abstract, no numbers
+40. An empty podium with a microphone under a single spotlight
+41. An antique clock covered in dust with time slowly passing, dark room
+42. A closed heavy door with a thin line of light beneath it
+43. Rows of empty seats in a large government chamber
+44. A dusty filing cabinet drawer slowly closing, dramatic side light
+
+=== SECTION 7: CONCLUSION AND CTA (images 45-50) ===
+45. A lone bright light in the night sky above a quiet landscape
+46. A balance scale: one side holding documents, the other a glowing orb of light
+47. Silhouette of a person at a window looking up at the stars
+48. A glowing notification bell floating in dark space, soft light
+49. Abstract speech bubbles floating upward into a starry night sky
+50. A starry sky slowly fading to black, a single bright star remaining
+
+=== TIPS ===
+- Use a fixed seed and the same style suffix so all 50 images look consistent.
+- Then animate each image 4-6 seconds in Kling or Wan (slow zoom or pan).
+- 50 images x ~6 sec = about 5 minutes, matching the script.
